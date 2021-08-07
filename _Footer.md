@@ -1,1 +1,1 @@
-> We can judge the heart of a man by his treatment of animals.
+_We can judge the heart of a man by his treatment of animals._
