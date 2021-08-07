@@ -1,1 +1,1 @@
-Basic token
+`Authorization: Bearer <token>`
