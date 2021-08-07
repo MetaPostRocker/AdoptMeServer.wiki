@@ -3,9 +3,11 @@
   Returns json data about all created pet types.
 
 * **URL**
+
   `/getAvailablePetTypes`
 
 * **Method:**
+
   `GET`
 
 * **Success Response:**
