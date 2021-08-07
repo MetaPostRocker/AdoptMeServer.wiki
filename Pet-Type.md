@@ -4,7 +4,7 @@
 
 * **URL**
 
-  ```/getAvailablePetTypes```
+  `/getAvailablePetTypes`
 
 * **Method:**
 
@@ -38,6 +38,6 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `[{"_id":"stringId1337", "name":"cat", "imgURL":"cats.com/mika", "__v":0}, ...]`
+    **Content:** `{"_id":"stringId1337", "name":"cat", "imgURL":"cats.com/mika", "__v":0}`
 
 
