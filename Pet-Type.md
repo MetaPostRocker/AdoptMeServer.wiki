@@ -2,42 +2,42 @@
 ----
   Returns json data about all created pet types.
 
-* **URL**
+***URL***
 
   `/getAvailablePetTypes`
 
-* **Method:**
+***Method***
 
   `GET`
 
-* **Success Response:**
+***Success Response***
 
-  * **Code:** 200 <br />
-    **Content:** `[{"_id":"stringId1337", "name":"cat", "imgURL":"cats.com/mika", "__v":0}, ...]`
+  * _Code: 200_ <br />
+    _Content:_ `[{"_id":"stringId1337", "name":"cat", "imgURL":"cats.com/mika", "__v":0}, ...]`
 
 
 **Create pet type**
 ----
   Creates new pet type from name and img URL.
 
-* **URL**
+***URL***
 
   `/createPetType`
 
-* **Method:**
+***Method***
 
   `POST`
 
-* **Data Params**
+***Data Params***
 
 | Attribute | Type   | Required | Description            |
 |-----------|--------|----------|------------------------|
 | name      | String | YES      | Name of a new pet type |
-| imgURL    | String | YES      | Image of type          |
+| imgURL    | String | YES      | Link to an animal pic  |
 
-* **Success Response:**
+***Success Response***
 
-  * **Code:** 200 <br />
-    **Content:** `{"_id":"stringId1337", "name":"cat", "imgURL":"cats.com/mika", "__v":0}`
+  * _Code: 200_ <br />
+    _Content:_ `{"_id":"stringId1337", "name":"cat", "imgURL":"cats.com/mika", "__v":0}`
 
 
