@@ -4,7 +4,7 @@
 
 * **URL**
 
-  `/getAvailablePetTypes`
+  ```/getAvailablePetTypes```
 
 * **Method:**
 
