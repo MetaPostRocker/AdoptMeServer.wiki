@@ -18,7 +18,7 @@
 | lastname  | String   | YES      | LN of the user                                                                |
 | username  | String   | YES      | Unique username                                                               |
 | password  | String   | YES      | PW of the user                                                                |
-| location  | Location | NO       | See [Location](https://github.com/MetaPostRocker/AdoptMeServer/wiki/Location) |
+| location  | Location | YES      | See [Location](https://github.com/MetaPostRocker/AdoptMeServer/wiki/Location) |
 
 ***Success Response***
 
