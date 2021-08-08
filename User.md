@@ -56,7 +56,7 @@
     {
       "refreshToken": "yourRefreshTokenString",
       "accessToken": "yourAccessTokenString",
-      "_id": "StringId",
+      "_id": "StringUserId",
       "firstname": "Jujunya",
       "lastname": "Ejik",
       "username": "rockstar"
