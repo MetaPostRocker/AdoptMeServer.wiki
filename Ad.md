@@ -30,7 +30,7 @@
 
 **Get user ads**
 ----
-  Returns json data about user ads if authenticated.
+  Returns json data about user ads if authenticated. You have to pass access token. See [Token](https://github.com/MetaPostRocker/AdoptMeServer/wiki/Token).
 
 ***URL***
 
@@ -69,7 +69,7 @@
 
 **Create ad**
 ----
-  Creates new ad of authorized user.
+  Creates new ad of authorized user. You have to pass access token. See [Token](https://github.com/MetaPostRocker/AdoptMeServer/wiki/Token).
 
 ***URL***
 
